@@ -1,65 +1,21 @@
-# Git & GitHub – Version Control & Collaboration
+# Git and GitHub Collaboration Lab
 
-### This modules focuses on Git, GitHub, and collaboration skills.
+A practical exercise in using Git branches and GitHub pull requests to review changes before merging them into a main branch.
 
-**Git** : is a free open source version control system installed locally on my computer.
+## Workflow practised
 
-**Git-Hub**: It's a cloud based hosting service built on top of git.
+1. Create a feature branch.
+2. Make and commit a focused change.
+3. Push the branch to GitHub.
+4. Open and review a pull request.
+5. Merge the reviewed change.
 
-**GitBash**: is a software application for microsoft windows environment that provides an emulation layer for   Git command line  
+The screenshots in `image/` document the exercise. The lab also covers Git basics, Git Bash, cloning, pulling, pushing, and using `.gitignore` to keep generated or sensitive files out of version control.
 
- 
-Key skills covered include: 
+## Safe habits
 
-- pushing 
-- pulling 
-- cloning 
-- branching and collaborating confidently.
+Keep credentials and local environment files out of Git. Use pull requests to make changes reviewable and keep commits focused.
 
-GitHub is highlighted as a crucial platform for modern DevOps collaboration.
+## Project context
 
-Factors on the version control: `.gitignore` (to avoid pushing unnecessary files and ensuring code safety like .terraform/ and state files).
-
-- Exploration of branching in Git, emphasizing its importance for safe collaboration, feature testing, and codebase stability.
-
-
-## Learning how to create and switch to a feature branch, make updates safely, push the branch, open a Pull Request, review code, and merge it back into the main branch.
-
-Below are the image description:
-
-
-- Initializing Git in my Nimbus-infra/Terraform folder
-
-- selecting main* to create `feature/nimbus-added-readme-file` "enter"
-
-- create a readme file  ` touch README.md` on the `main`
-
-- Adding, committing, and pushing to the `feature brach`
-
-![The Image shows the creation of the feature branch](image/feature1.png)
-
-![The Image shows the creation of the feature branch](image/feature2.png) 
-
-- Making updates safely without breaking the main branch
-
-- Confirming your code is now live and versioned safely on GitHub
-
-- Open a Pull Request, review code, and merge it back into main
-
-![Create a pull request](image/create-pull-request.png)
-
-![Create a pull request](image/pull-request1.png)
-
-![Create a pull request](image/pull-request2.png)
-
-![Create a pull request](image/pull-request3.png)
-
-- Merge request
-
-![The Image shows merge request](image/merge-pull-request.png)
-
-![The Image shows merge request](image/merge-pull-request1.png)
-
-- The professional workflow behind “Feature → Review → Merge”
-
-![The Image shows merge request](image/confirm-merge.png)
+A learning exercise in version control and collaboration, not a claim of employment or commercial delivery.
